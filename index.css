@@ -12,7 +12,7 @@ header * {
 }
 
 header {
-    padding: 5rem;
+    padding: 4rem;
 }
 
 .heading {
@@ -33,13 +33,14 @@ header {
 
 .contactContainer {
     display: flex;
-    justify-content: center;
+    justify-content: space-around;
     align-items: center;
-    margin-top: 1rem;
+    width: 30%;
+    margin: 1rem auto;
 }
 
 .socialIcon {
-    width: 3.5rem;
+    width: 4rem;
 }
 
 .wrapper {
@@ -60,11 +61,19 @@ header {
     }
     
     .heading {
-        font-size: 5rem;
+        font-size: 4.5rem;
     }
 
     .slogan {
-        font-size: 1rem;
+        font-size: 0.75rem;
+    }
+
+    .contactContainer {
+        width: 90%;
+    }
+
+    .socialIcon {
+        width: 3.5rem;
     }
 
     .wrapper {
