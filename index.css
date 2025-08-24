@@ -6,13 +6,76 @@ body {
     padding: 0;
 }
 
-header * {
+body * {
     margin: 0;
     padding: 0;
 }
 
+.centre {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.menuBar {
+    position: fixed;
+    height: 10vh;
+    width: 100%;
+    background: linear-gradient(#727272, #FFF);
+}
+
+.menuTitle {
+    position: absolute;
+    left: 2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.menuNavLinks {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 5rem;
+}
+
+.menuNavLinks .menuLink {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+
+.menuNavLinks .menuLink:hover {
+    color: #0046f6;
+    transition: color 0.3s ease;
+}
+
+.menuCTA {
+    position: absolute;
+    right: 2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    text-decoration: none;
+    color: #FFF;
+    font-weight: 700;
+    font-size: 1.3rem;
+    background-color: #0046f6;
+    padding: 0.5rem 1rem;
+    border-radius: 5vh;
+}
+
+.menuCTA:hover {
+    background-color: #0031c4;
+    transition: background-color 0.3s ease;
+}
+
 header {
-    padding: 4rem;
+    height: 90vh;
 }
 
 .heading {
@@ -40,7 +103,7 @@ header {
 }
 
 .socialIcon {
-    width: 4rem;
+    width: 5rem;
 }
 
 .wrapper {
